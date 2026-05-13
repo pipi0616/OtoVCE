@@ -1,0 +1,91 @@
+# step1_enrich/config.yaml — Step 1 数据富化的所有路径 / 配置
+#
+# 改这里就能改阈值 / 路径 / split 列表,不用动代码。
+# 加新 split → 加到 splits 列表 + hhl_source 映射 + DONE。
+
+# ───────────── 路径 ─────────────
+# hearing_data / hhl_preds 是 step1_enrich/inputs/ 下的 symlink,
+# 指向 hearing/ 项目的真实位置。换机器改 symlink 即可,config 不动。
+paths:
+  hearing_data:   /Users/pipi/Projects/QAFI_Paper/hearing_agent/step1_enrich/inputs/hearing_data
+  hhl_preds:      /Users/pipi/Projects/QAFI_Paper/hearing_agent/step1_enrich/inputs/hhl_preds
+  cache:          /Users/pipi/Projects/QAFI_Paper/hearing_agent/data/cache
+  network_cache:  /tmp/hl_network_cache.sqlite
+
+# ───────────── Split 列表 ─────────────
+# 5 个核心 split。本项目 production 三个验证集是后三个。
+splits:
+  - train
+  - val_dvd_strong
+  - val_dvd_full    # 38,410 DVD all-curated (broader than val_dvd_strong) — added 2026-05-06 for paper expansion
+  - val_holdgene_otof
+  - val_temporal_extended
+  - vus_pool
+  - val_mave        # 15,880 MAVE-measured variants in 13 HL genes (no PLM, no ClinVar y; mave_score column)
+  - val_mave_snv    # 9,314 SNV-accessible MAVE variants (subset; full dbNSFP coverage)
+  - val_mave_kcnq4  # 4,085 KCNQ4-only MAVE variants (main scoreset, normalized current)
+
+# ───────────── HHL PLM 预测 CSV 映射 ─────────────
+# 每个 split 对应 hearing/phase4v3_results/preds/ 下的一份 CSV。
+# 训练新版本 PLM → 改这里。
+hhl_source:
+  train:                                  phase4v3_delta_mt_preds_train.csv
+  val_dvd_strong:                         phase4v3_delta_mt_preds_V3_dvd_strong.csv
+  val_dvd_full:                           phase4v3_delta_mt_preds_V3_dvd_full.csv
+  val_holdgene_otof:                      phase4v3_delta_mt_preds_V1_otof.csv
+  val_temporal_extended:                  phase4v3_delta_mt_preds_V2_temporal.csv
+  val_temporal_extended_temporal_clean:   phase4v3_delta_mt_preds_V2_temporal.csv
+  vus_pool:                               phase4v3_delta_mt_preds_vus_pool.csv
+
+# ───────────── Temporal split 配置 ─────────────
+# val_temporal_extended 用 < 这天的 ClinVar P/LP 作 PS1/PM5 reference,
+# 防止 "未来" 标签泄漏。
+temporal:
+  source_split:  val_temporal_extended
+  cutoff_date:   "2024-01-01"
+
+# ───────────── myvariant.info API 配置 ─────────────
+# Step 6 (annotate_clean_predictors) 拉外网用。
+# 加 sqlite cache 后,同一个 variation_id 第二次跑秒出 (不再实际请求)。
+myvariant:
+  query_url:        https://myvariant.info/v1/query
+  rate_limit_sec:   0.05    # 每个请求后 sleep
+  timeout_sec:      20
+  max_retries:      3
+  retry_backoff:    2.0     # 失败后 sleep 2^attempt 秒
+  fields:
+    - dbnsfp.eve.score
+    - dbnsfp.eve.rankscore
+    - dbnsfp.esm1b.score
+    - dbnsfp.esm1b.rankscore
+    - dbnsfp.esm1b.pred
+    - dbnsfp.primateai.score
+    - dbnsfp.primateai.rankscore
+    - dbnsfp.primateai.pred
+    # phyloP / GERP — dbNSFP path corrected 2026-05-03 (was wrong path,
+    # 0% coverage; new path verified by direct API query).
+    - dbnsfp.phylop.100way_vertebrate.score
+    - dbnsfp.phylop.100way_vertebrate.rankscore
+    # GERP — myvariant fields filter strips '++' chars; use the new
+    # gerp.91_mammals path instead (verified 2026-05-03 via direct API query)
+    - dbnsfp.gerp.91_mammals.score
+    - dbnsfp.gerp.91_mammals.rankscore
+    # gnomAD homozygous counts — for BS2 (healthy adult homozygous evidence)
+    - gnomad_exome.hom
+    - gnomad_genome.hom
+    # REVEL / CADD / AlphaMissense — full-coverage path via dbNSFP (the
+    # final_revel/final_cadd/final_am_score paths only hit when the variant
+    # has a ClinVar id, which excludes most MAVE-only / novel variants).
+    # Added 2026-05-04 to give 100% predictor coverage on val_mave_*.
+    - dbnsfp.revel.score
+    - dbnsfp.revel.rankscore
+    - dbnsfp.alphamissense.score
+    - dbnsfp.alphamissense.rankscore
+    - dbnsfp.alphamissense.pred
+    - cadd.phred
+    - cadd.rawscore
+
+# ───────────── Logging ─────────────
+logging:
+  level: INFO     # DEBUG / INFO / WARNING / ERROR
+  format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"

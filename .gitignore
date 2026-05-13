@@ -1,0 +1,74 @@
+# --- Secrets ---
+.env
+*.key
+*.pem
+credentials*
+*.token
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# --- OS / IDE ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Notebook checkpoints ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Data, cache, intermediate outputs (NOT tracked in this code repo;
+#     full data is deposited on Zenodo, see README) ---
+data/
+*/cache/
+**/cache/
+
+# step-output and step-input data directories
+step1_enrich/data/
+step2_rules/data/
+step3_llm/inputs/
+step3_llm/outputs/
+step4_outputs/data/
+step5_experiments/results/
+
+# figure outputs (the figures themselves are in the manuscript and
+# on Zenodo; only the generation scripts are tracked here)
+step5_figures/figures/
+
+# --- Manuscript drafts (private; published version is in the journal) ---
+paper_draft/
+
+# --- Brainstorm / story notes (private) ---
+storyBD/
+STORY.md
+
+# --- Archived / legacy code not part of the released pipeline ---
+_archive/
+
+# --- Analysis directory contents kept private (notebooks + outputs);
+#     only the .py scripts under analysis/ are tracked ---
+analysis/data/
+analysis/outputs/
+analysis/*.csv
+analysis/*.parquet
+analysis/*.png
+analysis/*.pdf
+analysis/*.jsonl
+
+# --- Any stray raw data files at any depth ---
+*.parquet
+*.tsv
+*.gz
+*.bz2
+*.zip
+
+# --- LaTeX / pandoc intermediate ---
+*.aux
+*.log
+*.out
