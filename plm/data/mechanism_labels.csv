@@ -1,0 +1,492 @@
+gene,protein_change,mechanism_class,evidence_method,evidence_pmid,note
+SLC26A4,Ser28Gly,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=29.0%
+SLC26A4,Ser49Arg,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=104.0%
+SLC26A4,Pro76Ser,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=19.0%
+SLC26A4,Ser90Leu,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=1.0%
+SLC26A4,Thr99Arg,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=7.0%
+SLC26A4,Leu117Phe,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=95.0%
+SLC26A4,Pro123Ser,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=3.0%
+SLC26A4,Gly131Val,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=0.0%
+SLC26A4,Ser133Thr,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=2.0%
+SLC26A4,Gly139Ala,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=6.0%
+SLC26A4,Met147Thr,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=1.0%
+SLC26A4,Met147Val,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=6.0%
+SLC26A4,Val163Ile,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=105.0%
+SLC26A4,Val186Phe,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=11.0%
+SLC26A4,Thr193Ile,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=1.0%
+SLC26A4,Tyr214Cys,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=31.0%
+SLC26A4,Val239Asp,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=5.0%
+SLC26A4,Asp266Asn,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=107.0%
+SLC26A4,Thr307Ala,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=105.0%
+SLC26A4,Asn324Tyr,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=99.0%
+SLC26A4,Gly334Val,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=59.0%
+SLC26A4,Phe354Ser,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=97.0%
+SLC26A4,Lys369Glu,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=39.0%
+SLC26A4,Ala372Val,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=0.0%
+SLC26A4,Asn392Tyr,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=1.0%
+SLC26A4,Ser399Pro,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=79.0%
+SLC26A4,Ser408Phe,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=1.0%
+SLC26A4,Arg409His,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=3.0%
+SLC26A4,Thr410Lys,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=2.0%
+SLC26A4,Thr410Met,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=1.0%
+SLC26A4,Thr416Pro,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=2.0%
+SLC26A4,Gln421Leu,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=14.0%
+SLC26A4,Ile426Asn,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=64.0%
+SLC26A4,Leu445Trp,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=9.0%
+SLC26A4,Asn457Lys,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=36.0%
+SLC26A4,Arg470His,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=120.0%
+SLC26A4,Val483Glu,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=71.0%
+SLC26A4,Gly497Ser,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=10.0%
+SLC26A4,Thr527Pro,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=42.0%
+SLC26A4,Ile529Ser,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=16.0%
+SLC26A4,Tyr556Cys,transport_LOF,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=8.0%
+SLC26A4,Cys565Tyr,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=81.0%
+SLC26A4,Ser657Asn,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=33.0%
+SLC26A4,Val659Leu,functional,HEK293T_HCO3_Cl_antiport,31599023,surface=Yes hco3=38.0%
+SLC26A4,Ser666Phe,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=18.0%
+SLC26A4,Asp669Glu,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=1.0%
+SLC26A4,Phe683Ser,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=3.0%
+SLC26A4,Phe692Leu,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=36.0%
+SLC26A4,Leu703Pro,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=0.0%
+SLC26A4,Thr721Met,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=1.0%
+SLC26A4,His723Arg,trafficking,HEK293T_HCO3_Cl_antiport,31599023,surface=No hco3=13.0%
+GJB2,Arg75Trp,DN,literature_review,37106706,known dominant-negative GJB2 hotspot
+GJB2,Ser17Phe,DN,literature_review,37106706,known dominant-negative GJB2 hotspot
+GJB2,Asp50Asn,DN,literature_review,37106706,known dominant-negative GJB2 hotspot
+GJB2,Arg184Gln,DN,literature_review,37106706,known dominant-negative GJB2 hotspot
+GJB2,Cys202Phe,DN,literature_review,37106706,known dominant-negative GJB2 hotspot
+GJB2,Met34Thr,trafficking,literature_review,37106706,mild trafficking variant
+GJB2,Val37Ile,trafficking,literature_review,37106706,mild trafficking variant
+KCNQ4,Trp275Cys,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Trp276Leu,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Pro291Leu,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Gln480Ter,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Gly321Ser,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Leu281Ser,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Tyr160Ter,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Gln122Ter,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Gly296Cys,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Trp276Arg,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Gly285Cys,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Gly287Ser,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Gly285Ser,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Asp266Tyr,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,His234Arg,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Trp275Ser,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Leu274His,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Pro291Ser,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Tyr270His,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Trp275Arg,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Ala349Pro,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Gly296Ser,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Val230Glu,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Trp276Ser,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Trp242Ter,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Gly287Arg,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Tyr286Ser,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,His234Leu,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Trp294Ter,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Tyr556Ter,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Phe182Leu,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Glu260Lys,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Asp262Val,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Tyr286Cys,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Arg297Ser,DN_gating,rule_pore_region,33846771,pore residue (HL-VCEP PM1)
+KCNQ4,Arg331Gln,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Glu430Lys,LOF,rule_pore_region,33846771,non-pore region
+KCNQ4,Ser680Phe,LOF,rule_pore_region,33846771,non-pore region
+MYO7A,Glu1100Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Arg2024Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Gln234Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gly1982Arg,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Pro194Ser,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg1873Trp,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1620Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Met1Ile,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu1170Lys,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Glu1812Lys,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1917Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Arg657Trp,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg244Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg666Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Met283Ile,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln531Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys1810Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr108Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gly214Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg212Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Pro132Leu,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ala230Val,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ala26Glu,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln1816Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Pro1887Leu,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr863Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly1942Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Ser659Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu366Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu1327Lys,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Asp2010Asn,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Met1Val,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln462Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Cys635Tyr,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg972Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys2078Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Gln2066Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Arg1723Lys,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Ser1471Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr142Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp1558Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu800Pro,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Tyr559Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln1395Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln563Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp838Ter,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Arg570Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln390Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr1607Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Arg150Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu1312Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Asp437Asn,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg1861Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln1990Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Gly25Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln18Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln1138Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Gln655Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ser351Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Cys453Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp719Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu1837His,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln1820Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Trp1192Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Glu129Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu1778Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1919Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Asn1182Lys,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Glu166Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp2077Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Cys1326Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1716Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln2071Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Gly556Ser,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Phe1774Leu,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys1210Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Gln181Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp1431Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln706Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu476Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Cys652Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln1504Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly722Arg,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Glu2183Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Gln629Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln462Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp1466Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly564Ser,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln857Ter,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Trp1834Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln1754Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr2166Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Leu1851Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Trp184Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Cys705Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg2024Pro,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Ala397Gly,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln1088Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Leu1154Pro,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Leu16Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp2077Cys,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Thr2109Ile,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Gln1875Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Trp47Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr1380His,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Trp1972Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Ala1340Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln698Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln245Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ala1288Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr403Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg241Gly,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Phe1800Leu,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys164Asn,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln266Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg1701Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1510Lys,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys2028Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Arg853His,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Glu960Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln591Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg244Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr1474Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr999Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Cys2182Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Tyr1780Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Arg853Ser,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Gly2187Asp,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Glu968Asp,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln2017Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Glu1327Asp,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr89Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln109Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln1658Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Cys154Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu236Gln,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ala457Val,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln548Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Cys453Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,His133Gln,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln809Ter,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Cys628Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr1083Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Asn458Ile,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln821Ter,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Ser1605Tyr,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr1416Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys1952Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Ala397Val,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg1347Gly,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln1452Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Ser183Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys1759Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys2135Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Glu2062Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Tyr1989Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Glu450Val,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu1027Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Arg668His,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu1349Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys1455Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu1260Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Ser607Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys1000Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Trp1042Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Lys413Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Pro1887Ser,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu450Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gly1782Ser,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1679Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly1497Val,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys268Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys697Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu915Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys1727Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu512Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr658Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys1430Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln2119Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Cys1198Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Trp1648Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln903Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln1102Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Gln959Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly2137Arg,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Trp2107Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Glu1327Gln,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln1692Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln37Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr95Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Asp2010Tyr,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Met262Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu525Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr256Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp409Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu640Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gly404Glu,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys126Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu290Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp1545Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr95Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg83Ser,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr2042Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Tyr1814Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu528Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln1433Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Arg668Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ser1767Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu19Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Cys824Ter,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Lys1737Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln798Ter,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Leu281Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr1885Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu618Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg666Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln35Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys1478Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu475Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Cys286Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys1376Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Cys635Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu1407Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Tyr2084Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Lys1948Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Arg1873Gln,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1385Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1588Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln1901Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Gln5Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg1168Gln,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Trp11Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu1475Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Ser940Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1830Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln1091Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Gln451Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln1328Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Cys1870Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln1929Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Lys615Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys1441Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu238Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Lys2005Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Ser319Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ser1480Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu260Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln928Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gln819Ter,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Tyr1028Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1503Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Phe1346Ser,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Ser508Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr2016Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Lys768Ter,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Thr1841Arg,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu1197Pro,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Pro1243Arg,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Lys1104Ter,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Tyr95Phe,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr787Ter,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Glu45Ter,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Asn207Ser,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu1572Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Ile551Thr,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Val105Gly,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Asp8Gly,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Thr1822Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Arg740Pro,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Leu196Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gly1191Asp,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Cys153Tyr,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gln1178Pro,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Gly1982Glu,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Asp2010Gly,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Met599Ile,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gly556Val,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu1403Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Ala282Asp,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Trp2160Ter,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Trp1495Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1390Ter,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Val10Ala,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu73Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Asp75His,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu78Ala,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg83Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Pro131Leu,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,His133Asn,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,His133Asp,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,His133Tyr,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ile134Asn,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg147Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg150Gln,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ser160Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gly163Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Thr165Met,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Thr193Ile,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg206Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ser211Gly,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg212His,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Asp218Asn,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg241Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg241His,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu326Gln,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu347Ile,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg373Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg373His,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Thr381Met,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg395Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg395His,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ala397Asp,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Val411Ala,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu442Lys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu450Gln,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ala457Thr,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,His468Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ile487Val,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Pro541Leu,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Tyr560Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg570Gln,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg616Trp,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Ser617Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg634Gln,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Cys635Arg,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg649Trp,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Leu651Pro,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Cys652Tyr,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg666Gln,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg668Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Gly671Ser,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Arg675Cys,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Met708Val,motor_LOF,rule_uniprot_domain,33576163,motor head (ATP/actin binding)
+MYO7A,Glu737Gly,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Arg756Trp,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Ala771Ser,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Arg853Cys,IQ_LOF,rule_uniprot_domain,33576163,IQ calmodulin-binding
+MYO7A,Arg895Cys,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly955Ser,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Ile1045Thr,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Leu1122Ile,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Arg1146Gln,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Ile1157Asn,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Gly1159Ser,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Gly1159Val,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Ser1176Asn,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Asn1182Ser,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Pro1183Thr,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Ser1187Ile,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Gly1218Arg,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Ala1224Thr,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Arg1230His,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Arg1240Trp,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Arg1240Gln,MyTH4_LOF,rule_uniprot_domain,33576163,MyTH4 domain
+MYO7A,Pro1243Leu,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Pro1244Thr,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Asp1266Gly,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly1298Arg,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly1298Trp,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Val1319Ala,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Arg1343Ser,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Val1372Gly,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Thr1423Met,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Thr1427Met,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Ala1438Val,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Arg1463His,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu1484Phe,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Thr1496Lys,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Thr1496Met,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly1497Arg,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Asp1502Gly,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Thr1639Met,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Glu1641Lys,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly1651Ser,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Asp1689Asn,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Pro1726Leu,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Gly1782Ala,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu1836Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu1837Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Thr1841Met,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Val1854Met,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu1858Pro,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Arg1883Trp,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Arg1883Gln,tail_LOF,rule_uniprot_domain,33576163,other tail region
+MYO7A,Leu1935Pro,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Gly1942Arg,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Trp1998Cys,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Ala2009Thr,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,His2014Arg,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Tyr2015His,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Lys2021Arg,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Arg2061Gln,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Gly2163Ser,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Thr2184Met,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)
+MYO7A,Leu2193Phe,FERM2_cargo_LOF,rule_uniprot_domain,33576163,FERM2 cargo-binding (USH1B core)

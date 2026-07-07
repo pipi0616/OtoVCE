@@ -1,0 +1,37 @@
+{
+  "feats": [
+    "gnomad_af",
+    "gnomad_af_missing",
+    "missense_z",
+    "loeuf_v4",
+    "cadd",
+    "revel",
+    "revel_missing",
+    "am_rankscore",
+    "plddt"
+  ],
+  "mean": [
+    0.0015180546325753459,
+    0.7217144268774703,
+    1.4198543164525692,
+    0.7306665019762847,
+    29.16256324110672,
+    0.6216464920948616,
+    0.3950098814229249,
+    0.6428356052371542,
+    70.87635499011859
+  ],
+  "scale": [
+    0.027393356487497685,
+    0.44815478678063325,
+    2.1265290783147557,
+    0.38134422725211775,
+    10.45192821146657,
+    0.2719829560005359,
+    0.4888528152738528,
+    0.2612314760339785,
+    22.02718140770073
+  ],
+  "n_train": 8096,
+  "note": "StandardScaler(mean_, scale_) fitted on train_route2.csv[FEATS]; standardized = (raw-mean)/scale. Reproduces the training-time scaler used by 42_phase4_v3.py."
+}

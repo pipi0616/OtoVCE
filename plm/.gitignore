@@ -1,0 +1,6 @@
+# Re-include this package's data/ and weights, which the repo-root
+# .gitignore ('data/' rule) would otherwise exclude.
+!/data/
+!/data/**
+!/weights/
+!/weights/**
