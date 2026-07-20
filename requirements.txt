@@ -1,0 +1,26 @@
+# OtoVCE dependencies
+# Python 3.9+
+
+# --- Core data handling ---
+pandas>=2.0
+numpy>=1.24
+pyarrow>=12.0          # parquet checkpointing between pipeline sub-steps
+pyyaml>=6.0            # step1_enrich/config.yaml
+
+# --- HL-PLM (protein language model) ---
+torch>=2.2,<3
+transformers>=4.40     # facebook/esm2_t30_150M_UR50D
+peft>=0.10             # LoRA adapters
+
+# --- Statistics and evaluation ---
+scikit-learn>=1.3
+scipy>=1.10
+statsmodels>=0.14
+
+# --- LLM evidence layer ---
+openai>=1.0            # OpenAI-compatible client for the DeepSeek API
+python-dotenv>=1.0     # loads DEEPSEEK_API_KEY from .env
+requests>=2.31         # myvariant.info, NCBI E-utilities, LitVar2, PMC
+
+# --- Figures ---
+matplotlib>=3.7
